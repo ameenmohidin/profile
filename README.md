@@ -25,6 +25,6 @@ I specialize in bridging the gap between high-performance game engines (Unity) a
 ### 📊 Tactical Stats
 - 💬 Ask me about: **Multiplayer Synchronization & Shader Optimization**
 - 📫 Reach me: [mailto:ameenmohidin26@gmail.com]
-- 🔗 [LinkedIn]([your-link](https://www.linkedin.com/in/muhammad-mohidin-unity3d/)) | [Portfolio](your-link)
+- 🔗 [LinkedIn]((https://www.linkedin.com/in/muhammad-mohidin-unity3d/)) | [Portfolio](your-link)
 
 ---
